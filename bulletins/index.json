@@ -1,5 +1,17 @@
 {
-  "schema": 1,
-  "updated": null,
-  "bulletins": []
+ "schema": 1,
+ "updated": "2026-12-31T15:45:54+07:00",
+ "bulletins": [
+  {
+   "id": "20270101_1630_dinhky",
+   "loai": "dinhky",
+   "so": "01/DB-NĐQTRA",
+   "tieu_de": "Dự báo thời tiết, hải văn 10 ngày – ngày 01/01/2027",
+   "phat_hanh": "2027-01-01T16:30+07:00",
+   "hieu_luc_den": "2027-01-02T16:30+07:00",
+   "pdf": "bulletins/2027/01/QTRI_NDQTRA_20270101_1630.pdf",
+   "docx": "bulletins/2027/01/QTRI_NDQTRA_20270101_1630.docx",
+   "data": "bulletins/2027/01/QTRI_NDQTRA_20270101_1630.json"
+  }
+ ]
 }
